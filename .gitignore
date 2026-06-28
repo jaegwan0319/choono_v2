@@ -1,0 +1,19 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# PyInstaller (build outputs)
+build/
+dist/
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Excel/CSV/Text files (to prevent accidentally uploading actual bank statements or member list files)
+*.xlsx
+*.xls
+*.csv
+*.txt
+!requirements.txt
